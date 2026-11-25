@@ -1,0 +1,1 @@
+alert("Halo! Javascript berhasil berjalan!");
