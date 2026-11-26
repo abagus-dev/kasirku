@@ -1,0 +1,11 @@
+# File Sementara
+*.log
+temp/
+
+#File Rahasia
+.env
+.env.local
+
+#Folder Dependency
+node_modules/
+
